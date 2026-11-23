@@ -13,7 +13,6 @@
 - download: data/Projettest.pdf
 
 :::
-<img src="data/Logohealthv2.png" align="right" width="100">
 All positions include full social benefits (health insurance, pension) under the French public service framework. PhD candidates receive a gross monthly salary of **€2,100**. Post-doc and engineer positions are negotiated individually.
 
 For any question, contact [contact@authonom-health.fr](mailto:contact@authonom-health.fr) with the subject line **Application — [Position Name]**.

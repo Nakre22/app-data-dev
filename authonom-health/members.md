@@ -2,7 +2,7 @@
 - group: Members
 
 @members
-- description: The AUTHONOM HEALTH team brings together researchers from computer science, clinical medicine, and behavioral psychology at [Université Claude Bernard Lyon 1](https://www.univ-lyon1.fr). <img src="data/Logohealthv2.png" align="right" width="120"> Our interdisciplinary approach bridges digital technologies and healthcare practice.
+- description: The AUTHONOM HEALTH team brings together researchers from computer science, clinical medicine, and behavioral psychology at [Université Claude Bernard Lyon 1](https://www.univ-lyon1.fr). Our interdisciplinary approach bridges digital technologies and healthcare practice.
 - image: data/msh.jpg
 
 :::

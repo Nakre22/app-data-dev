@@ -2,8 +2,7 @@
 - group: Productions
 
 @documents
-- description: All publications are available open-access on [HAL Science](https://hal.science/). ![logo](data/Logoahealth.png){right} Internal reports and project deliverables are accessible to partners upon request. For preprints or collaboration inquiries, [contact us](mailto:contact@authonom-health.fr).
-- image: data/Logoahealth.png
+- description: All publications are available open-access on [HAL Science](https://hal.science/). Internal reports and project deliverables are accessible to partners upon request. For preprints or collaboration inquiries, [contact us](mailto:contact@authonom-health.fr).
 
 @item Complexity Landscape for Local Certification
 - type: Conference Paper
@@ -14,7 +13,6 @@
 - link: https://arxiv.org/pdf/2505.20915
 
 :::
-<img src="data/Logoahealth.png" align="left" width="64">
 The publications below span **theoretical computer science** and **applied digital health**. They reflect collaborative work with [Inria](https://inria.fr/), [CNRS](https://cnrs.fr/), and international partners.
 
 Researchers with institutional access can request full author copies via [HAL Open Archive](https://hal.science/).
