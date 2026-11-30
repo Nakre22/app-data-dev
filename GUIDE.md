@@ -340,6 +340,15 @@ Un projet apparaît dans `@projectlist` dès que son dossier existe. Avec
 
 ## 9. Dépannage
 
+**Vérifier son contenu : la page `/check`.** Après un push, ouvrez l'adresse du site suivie
+de `/check` (ex. `https://monsite.fr/check`). Elle liste, page par page, les problèmes
+relevés avec le fichier et la ligne concernés, y compris dans les fichiers inclus :
+palette inconnue (avec le nom proche suggéré), directive mal écrite, titre sans espace
+après `#`, clé accentuée, texte ignoré faute de `@end`, bloc `:::` non fermé, `id` en
+double, date d'événement illisible, lien `#ancre` sans section, `@include` introuvable,
+fichier absent de `data/`. Aucune page du site n'y renvoie et les moteurs de recherche
+ne l'indexent pas. Les noms de champs (`- emial:`) ne sont pas encore vérifiés.
+
 | Symptôme | Cause probable |
 |---|---|
 | La page n'est pas à jour | Attendre jusqu'à 5 minutes après le push |
